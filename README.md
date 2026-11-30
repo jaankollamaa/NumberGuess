@@ -2,7 +2,7 @@
 
 A terminal number guessing game built with [Bun](https://bun.sh) and TypeScript.
 
-The computer thinks of a random number between 1 and 100. You guess it, and after every wrong
+The computer thinks of a random number in a range you choose (1 to 100 by default). You guess it, and after every wrong
 guess you are told whether the number is **higher** or **lower**. Every guess is counted, and
 your result is saved to a scoreboard under your name.
 
@@ -19,8 +19,9 @@ bun start
 ```
 
 1. Enter your name so your score can be kept.
-2. Guess numbers between 1 and 100 (type `q` to quit).
-3. When you win, your guess count is added to the scoreboard and the top 10 are shown.
+2. Choose the lowest and highest number, or press Enter to keep the defaults (1 and 100).
+3. Guess the number (type `q` to quit).
+4. When you win, your guess count and range are added to the scoreboard and the top 10 are shown.
 
 Scores are saved to `scoreboard.json` (ignored by git), so they survive between runs.
 
