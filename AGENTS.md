@@ -46,4 +46,7 @@ Every change follows these five rules, in order.
 
 - Keep code readable and simple; add comments that explain *why*, not just *what*.
 - Handle edge cases (invalid input, missing or corrupt `scoreboard.json`, end of input).
+- **Show user-friendly error messages for invalid input.** Never crash and never show a raw error or
+  stack trace to the player. A good message says what was wrong and what to enter instead, for example
+  `Please enter a whole number from 1 to 100.` Invalid input must not count as a guess or change the score.
 - Never claim code is tested unless it was actually run.
